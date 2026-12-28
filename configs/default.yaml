@@ -1,0 +1,20 @@
+# Paths
+data_dir: data
+checkpoint_dir: checkpoints
+
+# Sentinel-2
+bands: [B02, B03, B04, B08, B11, B12]
+season: {start: "08-15", end: "09-30"}
+max_cloud_cover: 20
+
+# Labels
+inventories:
+  train: sgi2016
+  test: sgi2023
+
+# Development split (2016 data only)
+regions:
+  train: [Valais, Grisons]
+  val: [Bernese Oberland]
+
+seed: 42
